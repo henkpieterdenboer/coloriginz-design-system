@@ -1,0 +1,116 @@
+/* ============================================================
+   Coloriginz Design System — Components (plain CSS)
+   v1.0.0 · requires tokens.css
+   Prefix: .cz-   ·   import tokens.css first.
+   ============================================================ */
+
+/* ---- Typography helpers ---------------------------------- */
+.cz-display { font-family: var(--cz-font-heading); font-weight: var(--cz-weight-medium); font-size: var(--cz-text-display); line-height: 1.02; letter-spacing: -0.01em; color: var(--cz-text-heading); }
+.cz-h1 { font-family: var(--cz-font-heading); font-weight: var(--cz-weight-medium); font-size: var(--cz-text-h1); line-height: 1.1; color: var(--cz-text-heading); }
+.cz-h2 { font-family: var(--cz-font-heading); font-weight: var(--cz-weight-medium); font-size: var(--cz-text-h2); line-height: 1.15; color: var(--cz-text-heading); }
+.cz-h3 { font-family: var(--cz-font-body); font-weight: var(--cz-weight-bold); font-size: var(--cz-text-h3); color: var(--cz-text-heading); }
+.cz-body { font-family: var(--cz-font-body); font-weight: var(--cz-weight-book); font-size: var(--cz-text-body); line-height: 1.65; color: var(--cz-text); }
+.cz-small { font-family: var(--cz-font-body); font-size: var(--cz-text-small); line-height: 1.6; color: var(--cz-text-muted); }
+.cz-label { font-family: var(--cz-font-body); font-weight: var(--cz-weight-bold); font-size: var(--cz-text-label); letter-spacing: 0.18em; text-transform: uppercase; color: var(--cz-color-gold); }
+
+/* ---- Buttons --------------------------------------------- */
+.cz-btn {
+  font-family: var(--cz-font-body);
+  font-size: 14px;
+  font-weight: var(--cz-weight-bold);
+  line-height: 1;
+  padding: 12px 24px;
+  border-radius: var(--cz-radius-pill);
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--cz-color-navy);
+  color: #fff;
+  transition: background .18s ease, color .18s ease, transform .18s ease;
+}
+.cz-btn:hover { background: #16203a; }
+.cz-btn:active { transform: translateY(1px); }
+
+.cz-btn--accent { background: var(--cz-color-gold); color: var(--cz-color-navy); }
+.cz-btn--accent:hover { background: #b08f49; }
+
+.cz-btn--secondary { background: transparent; color: var(--cz-color-navy); border: 1.5px solid var(--cz-color-navy); padding: 11px 23px; }
+.cz-btn--secondary:hover { background: var(--cz-color-navy); color: #fff; }
+
+.cz-btn--text { background: transparent; color: var(--cz-color-navy); padding: 12px; }
+.cz-btn--text:hover { background: transparent; color: var(--cz-color-gold); }
+
+.cz-btn--sm { font-size: 12px; padding: 8px 16px; }
+.cz-btn--lg { font-size: 16px; padding: 15px 30px; }
+.cz-btn--block { width: 100%; }
+
+.cz-btn:disabled,
+.cz-btn--disabled { background: var(--cz-color-border); color: #A9A9A1; cursor: not-allowed; }
+.cz-btn:disabled:hover,
+.cz-btn--disabled:hover { background: var(--cz-color-border); color: #A9A9A1; }
+
+/* ---- Badges & tags --------------------------------------- */
+.cz-badge {
+  display: inline-flex; align-items: center;
+  font-family: var(--cz-font-body); font-size: 12px; font-weight: var(--cz-weight-bold);
+  padding: 5px 12px; border-radius: var(--cz-radius-pill);
+  color: #fff; background: var(--cz-color-green);
+}
+.cz-badge--gold   { background: var(--cz-color-gold);  color: var(--cz-color-navy); }
+.cz-badge--sky    { background: var(--cz-color-sky);   color: var(--cz-color-navy); }
+.cz-badge--green  { background: var(--cz-color-green); color: #fff; }
+.cz-badge--neutral{ background: var(--cz-color-lightgrey); color: var(--cz-color-darkgrey); border: 1px solid var(--cz-border-strong); }
+
+.cz-tag {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-family: var(--cz-font-body); font-size: 13px; font-weight: var(--cz-weight-medium);
+  color: var(--cz-color-navy); border: 1px solid var(--cz-border-strong);
+  padding: 6px 14px; border-radius: var(--cz-radius-pill);
+}
+.cz-tag__dot { width: 8px; height: 8px; border-radius: 50%; background: var(--cz-color-green); }
+
+/* ---- Form fields ----------------------------------------- */
+.cz-field { display: block; }
+.cz-field__label { display: block; font-family: var(--cz-font-body); font-size: 13px; font-weight: var(--cz-weight-medium); color: var(--cz-color-navy); margin-bottom: 8px; }
+.cz-field__hint  { display: block; font-family: var(--cz-font-body); font-size: 12px; color: var(--cz-text-subtle); margin-top: 7px; }
+
+.cz-input, .cz-select, .cz-textarea {
+  font-family: var(--cz-font-body);
+  width: 100%; font-size: 14px; color: var(--cz-color-navy);
+  padding: 12px 14px; border: 1.5px solid var(--cz-border-strong);
+  border-radius: 10px; background: #fff; outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.cz-textarea { resize: vertical; min-height: 46px; }
+.cz-select { appearance: none; }
+.cz-input:focus, .cz-select:focus, .cz-textarea:focus {
+  border-color: var(--cz-color-gold);
+  box-shadow: 0 0 0 3px var(--cz-focus-ring);
+}
+
+/* ---- Cards ----------------------------------------------- */
+.cz-card { background: #fff; border: 1px solid var(--cz-border); border-radius: var(--cz-radius-md); overflow: hidden; }
+.cz-card--pad { padding: var(--cz-space-xl); }
+.cz-card--elevated { box-shadow: var(--cz-shadow-card); }
+
+/* ---- Tabs / pill nav ------------------------------------- */
+.cz-tabs { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--cz-border); border-radius: var(--cz-radius-md); padding: 10px 18px; }
+.cz-tab { font-family: var(--cz-font-body); font-size: 14px; font-weight: var(--cz-weight-medium); color: var(--cz-color-darkgrey); padding: 9px 18px; border-radius: var(--cz-radius-pill); cursor: pointer; }
+.cz-tab:hover { background: var(--cz-color-lightgrey); }
+.cz-tab--active { font-weight: var(--cz-weight-bold); color: #fff; background: var(--cz-color-navy); }
+.cz-tab--active:hover { background: var(--cz-color-navy); }
+
+/* ---- Table ----------------------------------------------- */
+.cz-table { width: 100%; border-collapse: collapse; border: 1px solid var(--cz-border); border-radius: var(--cz-radius-md); overflow: hidden; }
+.cz-table thead th { background: var(--cz-color-lightgrey); text-align: left; padding: 13px 20px; font-family: var(--cz-font-body); font-size: 11px; font-weight: var(--cz-weight-bold); letter-spacing: 0.12em; text-transform: uppercase; color: var(--cz-text-muted); }
+.cz-table tbody td { padding: 15px 20px; font-family: var(--cz-font-body); font-size: 14px; color: var(--cz-color-navy); border-top: 1px solid var(--cz-border-subtle); }
+.cz-table tbody tr:nth-child(even) { background: #FCFCFB; }
+
+/* ---- Toggle ---------------------------------------------- */
+.cz-toggle { position: relative; width: 46px; height: 26px; border: none; border-radius: var(--cz-radius-pill); padding: 0; cursor: pointer; background: var(--cz-color-midgrey); transition: background .2s ease; }
+.cz-toggle[aria-checked="true"] { background: var(--cz-color-green); }
+.cz-toggle__knob { position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgba(0,0,0,.3); transition: transform .2s ease; }
+.cz-toggle[aria-checked="true"] .cz-toggle__knob { transform: translateX(20px); }

@@ -1,0 +1,81 @@
+/* ============================================================
+   Coloriginz Design System — Design Tokens
+   v1.0.0 · CSS Custom Properties
+   Single source of truth: tokens/design-tokens.json
+   ============================================================ */
+
+:root {
+  /* ---- Brand colours ------------------------------------ */
+  --cz-color-navy:       #1F2B42;  /* Donkerblauw · primair  */
+  --cz-color-gold:       #C2A25F;  /* Goud · accent          */
+  --cz-color-green:      #43544C;
+  --cz-color-sky:        #BAC8CA;
+  --cz-color-mauve:      #BCB5B3;
+  --cz-color-lightgrey:  #F1F2F2;
+  --cz-color-midgrey:    #BBBAB1;
+  --cz-color-darkgrey:   #3D3935;
+
+  /* ---- Tints (100 / 80 / 60 / 40 / 20 / 10) ------------- */
+  --cz-navy-100: #1F2B42; --cz-navy-80: #4C5568; --cz-navy-60: #79808E; --cz-navy-40: #A5AAB3; --cz-navy-20: #D2D5D9; --cz-navy-10: #E9EAEC;
+  --cz-gold-100: #C2A25F; --cz-gold-80: #CEB57F; --cz-gold-60: #DAC79F; --cz-gold-40: #E7DABF; --cz-gold-20: #F3ECDF; --cz-gold-10: #F9F6EF;
+  --cz-green-100: #43544C; --cz-green-80: #697670; --cz-green-60: #8E9894; --cz-green-40: #B4BBB7; --cz-green-20: #D9DDDB; --cz-green-10: #ECEEED;
+  --cz-sky-100: #BAC8CA; --cz-sky-80: #C8D3D5; --cz-sky-60: #D6DEDF; --cz-sky-40: #E3E9EA; --cz-sky-20: #F1F4F4; --cz-sky-10: #F8FAFA;
+  --cz-mauve-100: #BCB5B3; --cz-mauve-80: #C9C4C2; --cz-mauve-60: #D7D3D1; --cz-mauve-40: #E4E1E1; --cz-mauve-20: #F2F0F0; --cz-mauve-10: #F8F8F7;
+  --cz-lightgrey-100: #F1F2F2; --cz-lightgrey-80: #F4F5F5; --cz-lightgrey-60: #F7F7F7; --cz-lightgrey-40: #F9FAFA; --cz-lightgrey-20: #FCFCFC; --cz-lightgrey-10: #FEFEFE;
+  --cz-midgrey-100: #BBBAB1; --cz-midgrey-80: #C9C8C1; --cz-midgrey-60: #D6D6D0; --cz-midgrey-40: #E4E3E0; --cz-midgrey-20: #F1F1EF; --cz-midgrey-10: #F8F8F7;
+  --cz-darkgrey-100: #3D3935; --cz-darkgrey-80: #64615D; --cz-darkgrey-60: #8B8886; --cz-darkgrey-40: #B1B0AE; --cz-darkgrey-20: #D8D7D7; --cz-darkgrey-10: #ECEBEB;
+
+  /* ---- Semantic ----------------------------------------- */
+  --cz-text:            #3D3935;
+  --cz-text-heading:    #1F2B42;
+  --cz-text-muted:      #6E6E68;
+  --cz-text-subtle:     #9A9A90;
+  --cz-text-inverse:    #FFFFFF;
+  --cz-surface:         #FFFFFF;
+  --cz-surface-soft:    #FBFBF9;
+  --cz-surface-muted:   #F1F2F2;
+  --cz-surface-inverse: #1F2B42;
+  --cz-border:          #E6E6E0;
+  --cz-border-strong:   #DEDED8;
+  --cz-border-subtle:   #EFEFEA;
+  --cz-focus-ring:      rgba(194,162,95,0.18);
+
+  /* ---- Typography --------------------------------------- */
+  --cz-font-heading: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --cz-font-body:    'Hanken Grotesk', system-ui, Arial, sans-serif;
+
+  --cz-text-display: 72px;
+  --cz-text-h1:      42px;
+  --cz-text-h2:      32px;
+  --cz-text-h3:      24px;
+  --cz-text-body:    16px;
+  --cz-text-small:   13px;
+  --cz-text-label:   12px;
+
+  --cz-weight-light:  300;
+  --cz-weight-book:   400;
+  --cz-weight-medium: 500;
+  --cz-weight-bold:   700;
+  --cz-weight-black:  800;
+
+  /* ---- Spacing (8-pt ritme) ----------------------------- */
+  --cz-space-xs:  4px;
+  --cz-space-sm:  8px;
+  --cz-space-md:  16px;
+  --cz-space-lg:  24px;
+  --cz-space-xl:  32px;
+  --cz-space-2xl: 48px;
+  --cz-space-3xl: 64px;
+
+  /* ---- Radius ------------------------------------------- */
+  --cz-radius-sm:   6px;
+  --cz-radius-md:   14px;
+  --cz-radius-lg:   24px;
+  --cz-radius-pill: 999px;
+
+  /* ---- Elevation ---------------------------------------- */
+  --cz-shadow-sm:   0 1px 2px rgba(0,0,0,0.12);
+  --cz-shadow-md:   0 8px 22px rgba(0,0,0,0.10);
+  --cz-shadow-lg:   0 14px 34px rgba(0,0,0,0.28);
+  --cz-shadow-card: 0 12px 30px rgba(31,43,66,0.16);
+}

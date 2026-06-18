@@ -1,0 +1,32 @@
+{
+  "name": "@coloriginz/design-system",
+  "version": "1.0.0",
+  "description": "Coloriginz — Specialty Flower House. Design tokens, CSS and React components.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "react/index.js",
+  "exports": {
+    ".": "./react/index.js",
+    "./tokens": "./tokens/design-tokens.json",
+    "./css": "./css/coloriginz.css",
+    "./css/tokens": "./css/tokens.css",
+    "./css/components": "./css/components.css"
+  },
+  "files": [
+    "tokens",
+    "css",
+    "react",
+    "assets"
+  ],
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  },
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "coloriginz",
+    "branding"
+  ]
+}
